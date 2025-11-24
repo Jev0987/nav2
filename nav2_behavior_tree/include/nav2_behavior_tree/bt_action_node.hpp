@@ -118,7 +118,7 @@ public:
    * @return BT::PortsList Containing basic ports along with node-specific ports
    */
   static BT::PortsList providedBasicPorts(BT::PortsList addition)
-  {
+  {BtActionNode
     BT::PortsList basic = {
       BT::InputPort<std::string>("server_name", "Action server name"),
       BT::InputPort<std::chrono::milliseconds>("server_timeout")
